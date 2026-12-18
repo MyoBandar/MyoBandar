@@ -36,7 +36,6 @@ and products that get better every time you ship.
     <td>
       <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" /></a>
       <a href="https://www.sanity.io/"><img src="https://img.shields.io/badge/Sanity-0d1117?style=for-the-badge&logo=sanity&logoColor=F03E2F" alt="Sanity" /></a>
-      <a href="https://www.keycloak.org/"><img src="https://img.shields.io/badge/Keycloak-0d1117?style=for-the-badge&logo=keycloak&logoColor=4D9FE2" alt="Keycloak" /></a>
     </td>
   </tr>
   <tr>
@@ -88,6 +87,12 @@ and products that get better every time you ship.
       <a href="https://www.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare-0d1117?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" /></a>
       <a href="https://www.digitalocean.com/"><img src="https://img.shields.io/badge/DigitalOcean-0d1117?style=for-the-badge&logo=digitalocean&logoColor=0080FF" alt="DigitalOcean" /></a>
       <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td><a name="icon-shield-check"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%232EA043" width="18" height="18" alt="" align="absmiddle" /></a> <b>Identity &amp; Security</b></td>
+    <td>
+      <a href="https://www.keycloak.org/"><img src="https://img.shields.io/badge/Keycloak-0d1117?style=for-the-badge&logo=keycloak&logoColor=4D9FE2" alt="Keycloak" /></a>
     </td>
   </tr>
   <tr>
