@@ -36,6 +36,7 @@ and products that get better every time you ship.
     <td>
       <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" /></a>
       <a href="https://www.sanity.io/"><img src="https://img.shields.io/badge/Sanity-0d1117?style=for-the-badge&logo=sanity&logoColor=F03E2F" alt="Sanity" /></a>
+      <a href="https://firebase.google.com/"><img src="https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" /></a>
     </td>
   </tr>
   <tr>
@@ -66,7 +67,7 @@ and products that get better every time you ship.
     <td><a name="icon-cable"><img src="https://api.iconify.design/lucide/cable.svg?color=%232EA043" width="18" height="18" alt="" align="absmiddle" /></a> <b>Messaging &amp; APIs</b></td>
     <td>
       <a href="https://kafka.apache.org/"><img src="https://img.shields.io/badge/Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" /></a>
-      <a href="https://grpc.io/"><img src="https://img.shields.io/badge/gRPC-0d1117?style=for-the-badge" alt="gRPC" /></a>
+      <a href="https://grpc.io/"><img src="assets/badges/grpc.svg" alt="gRPC" /></a>
       <a href="https://restfulapi.net/"><img src="https://img.shields.io/badge/REST-0d1117?style=for-the-badge&logo=openapiinitiative&logoColor=6BA539" alt="REST" /></a>
       <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"><img src="https://img.shields.io/badge/WebSockets-0d1117?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets" /></a>
     </td>
@@ -83,7 +84,7 @@ and products that get better every time you ship.
   <tr>
     <td><a name="icon-cloud"><img src="https://api.iconify.design/lucide/cloud.svg?color=%232EA043" width="18" height="18" alt="" align="absmiddle" /></a> <b>Cloud &amp; CI</b></td>
     <td>
-      <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-0d1117?style=for-the-badge" alt="AWS" /></a>
+      <a href="https://aws.amazon.com/"><img src="assets/badges/aws.svg" alt="AWS" /></a>
       <a href="https://www.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare-0d1117?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" /></a>
       <a href="https://www.digitalocean.com/"><img src="https://img.shields.io/badge/DigitalOcean-0d1117?style=for-the-badge&logo=digitalocean&logoColor=0080FF" alt="DigitalOcean" /></a>
       <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" /></a>
@@ -100,10 +101,10 @@ and products that get better every time you ship.
     <td>
       <a href="https://grafana.com/oss/grafana/"><img src="https://img.shields.io/badge/Grafana-0d1117?style=for-the-badge&logo=grafana&logoColor=F46800" alt="Grafana" /></a>
       <a href="https://prometheus.io/"><img src="https://img.shields.io/badge/Prometheus-0d1117?style=for-the-badge&logo=prometheus&logoColor=E6522C" alt="Prometheus" /></a>
-      <a href="https://grafana.com/oss/loki/"><img src="https://img.shields.io/badge/Loki-0d1117?style=for-the-badge&logo=grafana&logoColor=F2CC0C" alt="Loki" /></a>
+      <a href="https://grafana.com/oss/loki/"><img src="assets/badges/loki.svg" alt="Loki" /></a>
       <br/>
-      <a href="https://grafana.com/oss/tempo/"><img src="https://img.shields.io/badge/Tempo-0d1117?style=for-the-badge&logo=grafana&logoColor=3D71D9" alt="Tempo" /></a>
-      <a href="https://grafana.com/oss/alloy-opentelemetry-collector/"><img src="https://img.shields.io/badge/Alloy-0d1117?style=for-the-badge&logo=grafana&logoColor=F46800" alt="Grafana Alloy" /></a>
+      <a href="https://grafana.com/oss/tempo/"><img src="assets/badges/tempo.svg" alt="Tempo" /></a>
+      <a href="https://grafana.com/oss/alloy-opentelemetry-collector/"><img src="assets/badges/alloy.svg" alt="Grafana Alloy" /></a>
       <a href="https://opentelemetry.io/"><img src="https://img.shields.io/badge/OpenTelemetry-0d1117?style=for-the-badge&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry" /></a>
     </td>
   </tr>
