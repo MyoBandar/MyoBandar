@@ -110,6 +110,7 @@ and products that get better every time you ship.
   <tr>
     <td><a name="icon-flask-conical"><img src="https://api.iconify.design/lucide/flask-conical.svg?color=%232EA043" width="18" height="18" alt="" align="absmiddle" /></a> <b>Testing</b></td>
     <td>
+      <a href="https://vitest.dev/"><img src="https://img.shields.io/badge/Vitest-0d1117?style=for-the-badge&logo=vitest&logoColor=6E9F18" alt="Vitest" /></a>
       <a href="https://www.cypress.io/"><img src="https://img.shields.io/badge/Cypress-0d1117?style=for-the-badge&logo=cypress&logoColor=04C38E" alt="Cypress" /></a>
       <a href="https://cucumber.io/"><img src="https://img.shields.io/badge/Cucumber-0d1117?style=for-the-badge&logo=cucumber&logoColor=23D96C" alt="Cucumber" /></a>
       <a href="https://www.postman.com/"><img src="https://img.shields.io/badge/Postman-0d1117?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" /></a>
