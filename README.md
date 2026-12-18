@@ -25,20 +25,20 @@ and products that get better every time you ship.
 
 <table>
   <tr>
-    <td><b>🎨 Design</b></td>
+    <td><img src="https://api.iconify.design/lucide/pen-tool.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Design</b></td>
     <td>
       <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" /></a>
     </td>
   </tr>
   <tr>
-    <td><b>🧠 Backend</b></td>
+    <td><img src="https://api.iconify.design/lucide/server.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Backend</b></td>
     <td>
       <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" /></a>
       <a href="https://www.sanity.io/"><img src="https://img.shields.io/badge/Sanity-0d1117?style=for-the-badge&logo=sanity&logoColor=F03E2F" alt="Sanity" /></a>
     </td>
   </tr>
   <tr>
-    <td><b>🖥️ Web</b></td>
+    <td><img src="https://api.iconify.design/lucide/globe.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Web</b></td>
     <td>
       <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
       <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
@@ -46,7 +46,7 @@ and products that get better every time you ship.
     </td>
   </tr>
   <tr>
-    <td><b>📱 Mobile</b></td>
+    <td><img src="https://api.iconify.design/lucide/smartphone.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Mobile</b></td>
     <td>
       <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" /></a>
       <a href="https://kotlinlang.org/"><img src="https://img.shields.io/badge/Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" /></a>
@@ -54,7 +54,7 @@ and products that get better every time you ship.
     </td>
   </tr>
   <tr>
-    <td><b>🗄️ Data</b></td>
+    <td><img src="https://api.iconify.design/lucide/database.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Data</b></td>
     <td>
       <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /></a>
       <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" /></a>
@@ -62,7 +62,7 @@ and products that get better every time you ship.
     </td>
   </tr>
   <tr>
-    <td><b>🔌 Messaging & APIs</b></td>
+    <td><img src="https://api.iconify.design/lucide/cable.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Messaging &amp; APIs</b></td>
     <td>
       <a href="https://kafka.apache.org/"><img src="https://img.shields.io/badge/Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" /></a>
       <a href="https://grpc.io/"><img src="https://img.shields.io/badge/gRPC-0d1117?style=for-the-badge" alt="gRPC" /></a>
@@ -71,7 +71,7 @@ and products that get better every time you ship.
     </td>
   </tr>
   <tr>
-    <td><b>🏗️ Infra</b></td>
+    <td><img src="https://api.iconify.design/lucide/layers.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Infra</b></td>
     <td>
       <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" /></a>
       <a href="https://www.terraform.io/"><img src="https://img.shields.io/badge/Terraform-0d1117?style=for-the-badge&logo=terraform&logoColor=844FBA" alt="Terraform" /></a>
@@ -80,7 +80,7 @@ and products that get better every time you ship.
     </td>
   </tr>
   <tr>
-    <td><b>☁️ Cloud & CI</b></td>
+    <td><img src="https://api.iconify.design/lucide/cloud.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Cloud &amp; CI</b></td>
     <td>
       <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-0d1117?style=for-the-badge" alt="AWS" /></a>
       <a href="https://www.digitalocean.com/"><img src="https://img.shields.io/badge/DigitalOcean-0d1117?style=for-the-badge&logo=digitalocean&logoColor=0080FF" alt="DigitalOcean" /></a>
@@ -88,7 +88,7 @@ and products that get better every time you ship.
     </td>
   </tr>
   <tr>
-    <td><b>✅ Testing</b></td>
+    <td><img src="https://api.iconify.design/lucide/flask-conical.svg?color=%231CFF84" width="18" height="18" alt="" align="absmiddle" /> <b>Testing</b></td>
     <td>
       <a href="https://www.cypress.io/"><img src="https://img.shields.io/badge/Cypress-0d1117?style=for-the-badge&logo=cypress&logoColor=04C38E" alt="Cypress" /></a>
       <a href="https://cucumber.io/"><img src="https://img.shields.io/badge/Cucumber-0d1117?style=for-the-badge&logo=cucumber&logoColor=23D96C" alt="Cucumber" /></a>
@@ -140,7 +140,7 @@ and products that get better every time you ship.
 ### 💡 Currently Leveling Up
 
 - 🤖 **AI & Machine Learning**
-- 🇯🇵 **日本語**: JLPT N2 ✅, still going
+- 🇯🇵 **日本語**: JLPT N3 ✅, studying for N2
 
 > _"Your knowledge is a lagging measure of your learning habits."_<br/>
 > — James Clear, _Atomic Habits_
